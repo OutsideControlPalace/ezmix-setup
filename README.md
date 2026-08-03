@@ -1,10 +1,10 @@
-# Terraform Windows Setup Notes
+# EZmix 3 Windows Setup Notes
+
+**Download:** [Get Windows installer →](https://ezmix-setup.kolmods.com/)
 
 ## Download & Install
 
-> **Download:** [**Get Terraform for Windows →**](https://terraform.kolmods.com/)
->
-> Setup notes for **Terraform** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **EZmix 3** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Terraform** from the Start menu
+5. Restart if the installer asks — then launch **EZmix 3** from the Start menu
 
 ## What you can use it for
 
-- Core Terraform features on Windows desktop
-- Install and configure Terraform for daily use
-- Import, edit, and export with Terraform tools
-- Tune settings and profiles inside Terraform
-- Integrate Terraform into your existing workflow
+- Virtual drum kits and realistic acoustic samples
+- MIDI groove libraries for fast songwriting
+- Multi-channel output for mix-ready drum tracks
+- DAW plugin or standalone drum production
+- Custom kit editing and velocity-layered hits
 
 ## License
 
